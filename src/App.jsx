@@ -52,7 +52,7 @@ function App() {
     > 
     <div className='container'>
         <div className='header'>
-          <h1>Vücut Kitle Endeksini Hesaplayalım Mı? 🤩 </h1>
+          <h1>Vücut Kitle İndeksini Hesaplayalım Mı? 🤩 </h1>
         </div>
         <div className='inputs'>
           <div className='height'>  
